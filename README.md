@@ -1,6 +1,6 @@
 ### Hello there 👋
 
-I'm Brenda.   
+I'm [Brenda](https://about-qtb.streamlit.app/).   
 I'm a Data Scientist and Web Developer 🇨🇲🇪🇦 because it's fun to see many different perspectives..  
 I'm interested in:
 ```
